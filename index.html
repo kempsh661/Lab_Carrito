@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Mini Tienda</title>
+    
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+        <span class="navbar-brand">
+            Kem Shop
+        </span>
+        <span class="badge bg-danger" id="badge">
+            0
+        </span>
+        </div>
+    </nav>
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md-8">
+                <h2 class="mb-4">Productos</h2>
+                <div class="card mb-3">
+                    <div class="card-body">
+                    <h5 class="card-title">
+                        Portatil Gamer
+                    </h5>
+                    <p class="card-text">
+                        $4.700.000
+                    </p>
+                    <button class="btn btn-primary btn-agregar"
+                    data-nombre="portatil gamer"
+                    data-precio="4700000"
+                    >
+                        Agregar
+                    </button>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-body">
+                    <h5 class="card-title">
+                        Teclado
+                    </h5>
+                    <p class="card-text">
+                        $230.000
+                    </p>
+                    <button class="btn btn-primary btn-agregar"
+                    data-nombre="teclado"
+                    data-precio="230000"
+                    >
+                        Agregar
+                    </button>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-body">
+                    <h5 class="card-title">
+                        Monitor
+                    </h5>
+                    <p class="card-text">
+                        $780.000
+                    </p>
+                    <button class="btn btn-primary btn-agregar"
+                    data-nombre="monitor"
+                    data-precio="780000"
+                    >
+                        Agregar
+                    </button>
+                    </div>
+                </div>
+                <div class="card mb-3">
+                    <div class="card-body">
+                    <h5 class="card-title">
+                        Mause
+                    </h5>
+                    <p class="card-text">
+                        $125.000
+                    </p>
+                    <button class="btn btn-primary btn-agregar"
+                    data-nombre="mause"
+                    data-precio="125000"
+                    >
+                        Agregar
+                    </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <h2>Carrito</h2>
+                <ul id="lista-carrito" class="list-group mb-3">
+
+                </ul>
+                <p>
+                    Total:
+                    <span id="total">
+                        $0
+                    </span>
+                </p>
+                <button class="btn btn-danger" id="btn-vaciar">
+                    Vaciar carrito 
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
